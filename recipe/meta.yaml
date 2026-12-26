@@ -3,7 +3,7 @@
 
 package:
   name: r-coursekata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2c96089c24975de427793978c25d279d17fb5121ac179c53eabe047ba7f36728
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
